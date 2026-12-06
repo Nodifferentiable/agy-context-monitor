@@ -17,8 +17,8 @@
 
 If you discover a security or privacy issue, please open a private security advisory on GitHub:
 
-- https://github.com/Nodifferentiable/agy-context-monitor/security/advisories/new
+- https://github.com/antigravity-plugins/agy-context-monitor/security/advisories/new
 
 Alternatively, for non-sensitive issues, file an issue at:
 
-- https://github.com/Nodifferentiable/agy-context-monitor/issues
+- https://github.com/antigravity-plugins/agy-context-monitor/issues

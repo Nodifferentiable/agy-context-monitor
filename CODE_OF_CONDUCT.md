@@ -54,7 +54,7 @@ Instances of abusive, harassing, or otherwise unacceptable behavior may be
 reported to the project maintainers by opening a confidential security advisory
 or contacting the maintainers via the repository's GitHub Issues:
 
-- https://github.com/Nodifferentiable/agy-context-monitor/issues
+- https://github.com/antigravity-plugins/agy-context-monitor/issues
 
 All complaints will be reviewed and investigated promptly and fairly. All
 project maintainers are obligated to respect the privacy and security of the

@@ -6,7 +6,7 @@
 #   .\install.ps1 doctor
 #   .\install.ps1 uninstall
 # Remote usage:
-#   irm https://raw.githubusercontent.com/Nodifferentiable/agy-context-monitor/main/install.ps1 | iex
+#   irm https://raw.githubusercontent.com/antigravity-plugins/agy-context-monitor/main/install.ps1 | iex
 
 $__agyCmScriptPath = ""
 if ($null -ne $MyInvocation.MyCommand -and $null -ne $MyInvocation.MyCommand.PSObject.Properties["Path"]) {
@@ -35,7 +35,7 @@ $__agyCmState = @{ ExitCode = 0 }
   )
 
   $ErrorActionPreference = "Stop"
-  $defaultRepo = "https://github.com/Nodifferentiable/agy-context-monitor.git"
+  $defaultRepo = "https://github.com/antigravity-plugins/agy-context-monitor.git"
 
   function Test-Node20 {
     if (-not (Get-Command node -ErrorAction SilentlyContinue)) {

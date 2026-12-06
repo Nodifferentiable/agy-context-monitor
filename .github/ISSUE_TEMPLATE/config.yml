@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
   - name: Antigravity Plugins Suite Hub
-    url: https://github.com/Nodifferentiable/antigravity-plugins
+    url: https://github.com/antigravity-plugins/antigravity-plugins
     about: Browse the full suite and shared installation standards.
   - name: Security Advisory
-    url: https://github.com/Nodifferentiable/agy-context-monitor/security/advisories/new
+    url: https://github.com/antigravity-plugins/agy-context-monitor/security/advisories/new
     about: Report a security or privacy vulnerability privately.

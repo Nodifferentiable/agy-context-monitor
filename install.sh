@@ -9,9 +9,9 @@ set -eu
 #   ./install.sh doctor
 #   ./install.sh uninstall
 # Remote usage:
-#   curl -fsSL https://raw.githubusercontent.com/Nodifferentiable/agy-context-monitor/main/install.sh | sh
+#   curl -fsSL https://raw.githubusercontent.com/antigravity-plugins/agy-context-monitor/main/install.sh | sh
 
-DEFAULT_REPO="https://github.com/Nodifferentiable/agy-context-monitor.git"
+DEFAULT_REPO="https://github.com/antigravity-plugins/agy-context-monitor.git"
 if [ -n "${HOME:-}" ]; then
   PLUGINS_DIR="${HOME}/.gemini/config/plugins"
 else

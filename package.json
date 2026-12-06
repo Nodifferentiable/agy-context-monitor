@@ -18,13 +18,13 @@
       "url": "https://github.com/huxin-li"
     }
   ],
-  "homepage": "https://github.com/Nodifferentiable/agy-context-monitor#readme",
+  "homepage": "https://github.com/antigravity-plugins/agy-context-monitor#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Nodifferentiable/agy-context-monitor.git"
+    "url": "https://github.com/antigravity-plugins/agy-context-monitor.git"
   },
   "bugs": {
-    "url": "https://github.com/Nodifferentiable/agy-context-monitor/issues"
+    "url": "https://github.com/antigravity-plugins/agy-context-monitor/issues"
   },
   "keywords": [
     "antigravity",

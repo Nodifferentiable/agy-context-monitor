@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/Nodifferentiable/antigravity-plugins">
+<a href="https://github.com/antigravity-plugins/antigravity-plugins">
   <img src="https://img.shields.io/badge/Part_of-Antigravity_Plugins_%26_Skills_Suite-38bdf8?style=for-the-badge&logo=google&logoColor=white" alt="Part of Antigravity Plugins & Skills Suite" />
 </a>
 
@@ -94,18 +94,18 @@ Antigravity sessions grow fast across multi-step tool calls. Without live visibi
 
 **Windows (PowerShell)**
 ```powershell
-irm https://raw.githubusercontent.com/Nodifferentiable/agy-context-monitor/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/antigravity-plugins/agy-context-monitor/main/install.ps1 | iex
 ```
 
 **macOS / Linux (POSIX Shell)**
 ```sh
-curl -fsSL https://raw.githubusercontent.com/Nodifferentiable/agy-context-monitor/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/antigravity-plugins/agy-context-monitor/main/install.sh | sh
 ```
 
 ### Local Clone & CLI Management
 
 ```sh
-git clone https://github.com/Nodifferentiable/agy-context-monitor.git
+git clone https://github.com/antigravity-plugins/agy-context-monitor.git
 cd agy-context-monitor
 
 # Install into ~/.gemini/config/plugins/context-monitor (preserves existing user settings)
@@ -169,8 +169,8 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md), [CHANGELOG.md](./CHANGELOG.md), and [C
 
 | Repository | Focus | Link |
 | :--- | :--- | :--- |
-| **antigravity-plugins** | Suite index, unified installers & shared standards | [Nodifferentiable/antigravity-plugins](https://github.com/Nodifferentiable/antigravity-plugins) |
-| **agy-memory-harness** | 5-track isolated/global memory, skill forge & live trajectory translator | [Nodifferentiable/agy-memory-harness](https://github.com/Nodifferentiable/agy-memory-harness) |
-| **agy-context-monitor** *(this repo)* | Context window, 3-way cache hit rate, `1:0.1:5` credits & `tok/s` telemetry | [Nodifferentiable/agy-context-monitor](https://github.com/Nodifferentiable/agy-context-monitor) |
-| **agy-cua-desktop** | 5-tier script-first desktop automation, COM introspection & guardrails | [Nodifferentiable/agy-cua-desktop](https://github.com/Nodifferentiable/agy-cua-desktop) |
-| **agy-github** | Zero-plaintext-token GitHub MCP proxy, REST/GraphQL & 4-tier safety guard | [Nodifferentiable/agy-github](https://github.com/Nodifferentiable/agy-github) |
+| **antigravity-plugins** | Suite index, unified installers & shared standards | [antigravity-plugins/antigravity-plugins](https://github.com/antigravity-plugins/antigravity-plugins) |
+| **agy-memory-harness** | 5-track isolated/global memory, skill forge & live trajectory translator | [antigravity-plugins/agy-memory-harness](https://github.com/antigravity-plugins/agy-memory-harness) |
+| **agy-context-monitor** *(this repo)* | Context window, 3-way cache hit rate, `1:0.1:5` credits & `tok/s` telemetry | [antigravity-plugins/agy-context-monitor](https://github.com/antigravity-plugins/agy-context-monitor) |
+| **agy-cua-desktop** | 5-tier script-first desktop automation, COM introspection & guardrails | [antigravity-plugins/agy-cua-desktop](https://github.com/antigravity-plugins/agy-cua-desktop) |
+| **agy-github** | Zero-plaintext-token GitHub MCP proxy, REST/GraphQL & 4-tier safety guard | [antigravity-plugins/agy-github](https://github.com/antigravity-plugins/agy-github) |

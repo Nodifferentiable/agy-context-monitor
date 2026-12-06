@@ -6,7 +6,7 @@ Thank you for helping improve Context Monitor!
 
 1. Clone the repository and verify Python `>= 3.10` and Node.js `>= 20` are installed:
    ```sh
-   git clone https://github.com/Nodifferentiable/agy-context-monitor.git
+   git clone https://github.com/antigravity-plugins/agy-context-monitor.git
    cd agy-context-monitor
    node scripts/install.mjs doctor
    ```

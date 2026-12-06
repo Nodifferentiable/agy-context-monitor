@@ -101,7 +101,7 @@ test("2. Manifest, MCP config, hooks.json, package.json, SVGs, shell scripts, an
   assert.equal(plugin.name, "context-monitor");
   assert.equal(plugin.version, "1.0.0");
   assert.equal(plugin.license, "MIT");
-  assert.equal(plugin.repository, "https://github.com/Nodifferentiable/agy-context-monitor");
+  assert.equal(plugin.repository, "https://github.com/antigravity-plugins/agy-context-monitor");
   assert.ok(plugin.$schema && plugin.author && plugin.author.name === "Nodifferentiable");
   assert.ok(!("email" in plugin.author));
   assert.ok(Array.isArray(plugin.keywords) && plugin.keywords.length >= 4);

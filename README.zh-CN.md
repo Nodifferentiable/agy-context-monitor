@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/Nodifferentiable/antigravity-plugins">
+<a href="https://github.com/antigravity-plugins/antigravity-plugins">
   <img src="https://img.shields.io/badge/Antigravity_套件成员-Plugins_%26_Skills_Suite-38bdf8?style=for-the-badge&logo=google&logoColor=white" alt="Antigravity 插件与技能套件成员" />
 </a>
 
@@ -89,18 +89,18 @@
 
 **Windows (PowerShell)**
 ```powershell
-irm https://raw.githubusercontent.com/Nodifferentiable/agy-context-monitor/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/antigravity-plugins/agy-context-monitor/main/install.ps1 | iex
 ```
 
 **macOS / Linux (POSIX Shell)**
 ```sh
-curl -fsSL https://raw.githubusercontent.com/Nodifferentiable/agy-context-monitor/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/antigravity-plugins/agy-context-monitor/main/install.sh | sh
 ```
 
 ### 本地克隆与 CLI 管理
 
 ```sh
-git clone https://github.com/Nodifferentiable/agy-context-monitor.git
+git clone https://github.com/antigravity-plugins/agy-context-monitor.git
 cd agy-context-monitor
 
 # 安装至 ~/.gemini/config/plugins/context-monitor（自动保留已有用户偏好设置）
@@ -154,8 +154,8 @@ python3 build_dashboard.py
 
 | 仓库 | 定位与职责 | 链接 |
 | :--- | :--- | :--- |
-| **antigravity-plugins** | 总仓索引、统一安装脚本与开源规范 | [Nodifferentiable/antigravity-plugins](https://github.com/Nodifferentiable/antigravity-plugins) |
-| **agy-memory-harness** | 五轨项目隔离/全局共享记忆、技能工坊与实时轨迹翻译 | [Nodifferentiable/agy-memory-harness](https://github.com/Nodifferentiable/agy-memory-harness) |
-| **agy-context-monitor** *(本仓库)* | 精确上下文占用、三路缓存命中率、`1:0.1:5` 等效额度与 `tok/s` 监控 | [Nodifferentiable/agy-context-monitor](https://github.com/Nodifferentiable/agy-context-monitor) |
-| **agy-cua-desktop** | 5 级脚本优先桌面自动化、COM 内省与 Turbo 护栏 | [Nodifferentiable/agy-cua-desktop](https://github.com/Nodifferentiable/agy-cua-desktop) |
-| **agy-github** | 零明文令牌代理 GitHub MCP、REST/GraphQL 与四级安全护栏 | [Nodifferentiable/agy-github](https://github.com/Nodifferentiable/agy-github) |
+| **antigravity-plugins** | 总仓索引、统一安装脚本与开源规范 | [antigravity-plugins/antigravity-plugins](https://github.com/antigravity-plugins/antigravity-plugins) |
+| **agy-memory-harness** | 五轨项目隔离/全局共享记忆、技能工坊与实时轨迹翻译 | [antigravity-plugins/agy-memory-harness](https://github.com/antigravity-plugins/agy-memory-harness) |
+| **agy-context-monitor** *(本仓库)* | 精确上下文占用、三路缓存命中率、`1:0.1:5` 等效额度与 `tok/s` 监控 | [antigravity-plugins/agy-context-monitor](https://github.com/antigravity-plugins/agy-context-monitor) |
+| **agy-cua-desktop** | 5 级脚本优先桌面自动化、COM 内省与 Turbo 护栏 | [antigravity-plugins/agy-cua-desktop](https://github.com/antigravity-plugins/agy-cua-desktop) |
+| **agy-github** | 零明文令牌代理 GitHub MCP、REST/GraphQL 与四级安全护栏 | [antigravity-plugins/agy-github](https://github.com/antigravity-plugins/agy-github) |
