@@ -17,6 +17,9 @@
 **Zero-intrusion observability for Google Antigravity — exact context window occupancy, 3-way cache hit rates, API-proportional credit math (`1 : 0.1 : 5`), and millisecond `tok/s` generation speed.**
 
 <p>
+  <a href="https://github.com/antigravity-plugins/antigravity-plugins"><img src="https://img.shields.io/github/stars/antigravity-plugins/antigravity-plugins?style=flat-square&label=Suite%20Stars&color=FACC15&labelColor=0F172A" alt="Suite Stars" /></a>
+  <a href="https://antigravity-plugins.github.io/#context-monitor"><img src="https://img.shields.io/badge/Live_Playground-30s_Interactive_Demo-0052FF?style=flat-square&labelColor=0F172A" alt="30s Live Playground" /></a>
+  <a href="https://glama.ai/mcp/servers/antigravity-plugins/agy-context-monitor"><img src="https://glama.ai/mcp/servers/antigravity-plugins/agy-context-monitor/badges/score.svg" alt="Glama MCP Server" /></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-10b981.svg" alt="License: MIT" /></a>
   <img src="https://img.shields.io/badge/Python-%E2%89%A53.10-3776ab.svg" alt="Python >= 3.10" />
   <img src="https://img.shields.io/badge/Node.js-%E2%89%A520_(optional)-339933.svg" alt="Node.js >= 20 optional" />
@@ -24,7 +27,7 @@
 </p>
 
 <p>
-  <strong>English</strong> · <a href="./README.zh-CN.md">简体中文</a> · <a href="./INSTALL_FOR_AGENT.md">Agent Install Guide</a>
+  <strong>English</strong> · <a href="./README.zh-CN.md">简体中文</a> · <a href="https://antigravity-plugins.github.io/#context-monitor">30s Live Playground</a> · <a href="./INSTALL_FOR_AGENT.md">Agent Install Guide</a>
 </p>
 
 </div>
@@ -123,6 +126,10 @@ node scripts/install.mjs uninstall
 
 > Direct Python invocation is also supported everywhere: `python3 -X utf8 -u setup_local.py [--doctor | --uninstall | --target-dir <dir>]`.
 
+> **Glama MCP Directory & Online Inspector:** Browse live tool schemas, inspect the Tool Definition Quality Score (TDQS), and test tools online via [MCP Inspector](https://glama.ai/mcp/inspector) on the [agy-context-monitor Glama listing](https://glama.ai/mcp/servers/antigravity-plugins/agy-context-monitor).
+
+> **Zero-Install Interactive Demo:** Try the live 200K cache-hit savings calculator & telemetry simulator in 30 seconds at **[antigravity-plugins.github.io/#context-monitor](https://antigravity-plugins.github.io/#context-monitor)**, and ⭐ **Star the flagship suite at [antigravity-plugins/antigravity-plugins](https://github.com/antigravity-plugins/antigravity-plugins)**.
+
 ---
 
 ## Usage in Antigravity
@@ -174,3 +181,5 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md), [CHANGELOG.md](./CHANGELOG.md), and [C
 | **agy-context-monitor** *(this repo)* | Context window, 3-way cache hit rate, `1:0.1:5` credits & `tok/s` telemetry | [antigravity-plugins/agy-context-monitor](https://github.com/antigravity-plugins/agy-context-monitor) |
 | **agy-cua-desktop** | 5-tier script-first desktop automation, COM introspection & guardrails | [antigravity-plugins/agy-cua-desktop](https://github.com/antigravity-plugins/agy-cua-desktop) |
 | **agy-github** | Zero-plaintext-token GitHub MCP proxy, REST/GraphQL & 4-tier safety guard | [antigravity-plugins/agy-github](https://github.com/antigravity-plugins/agy-github) |
+
+If `agy-context-monitor` gives you clarity on context cache savings, please test the simulator at [antigravity-plugins.github.io/#context-monitor](https://antigravity-plugins.github.io/#context-monitor) and ⭐ **Star the flagship suite hub at [antigravity-plugins/antigravity-plugins](https://github.com/antigravity-plugins/antigravity-plugins)**!

@@ -280,6 +280,14 @@ def _handle_request(msg: dict[str, Any], data_dir: Path) -> None:
         )
         return
 
+    if method == "resources/templates/list":
+        _send_response(msg_id, {"resourceTemplates": []})
+        return
+
+    if method == "prompts/list":
+        _send_response(msg_id, {"prompts": []})
+        return
+
     if method == "tools/list":
         _send_response(msg_id, {"tools": TOOLS_DEF})
         return

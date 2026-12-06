@@ -17,6 +17,9 @@
 **零侵入原生 Antigravity 上下文可观测插件 —— 精确监控上下文窗口占用、三路缓存命中率、API 等效额度消耗（`1 : 0.1 : 5`）与毫秒级 `tok/s` 生成速度。**
 
 <p>
+  <a href="https://github.com/antigravity-plugins/antigravity-plugins"><img src="https://img.shields.io/github/stars/antigravity-plugins/antigravity-plugins?style=flat-square&label=Suite%20Stars&color=FACC15&labelColor=0F172A" alt="Suite Stars" /></a>
+  <a href="https://antigravity-plugins.github.io/#context-monitor"><img src="https://img.shields.io/badge/Live_Playground-30s_Interactive_Demo-0052FF?style=flat-square&labelColor=0F172A" alt="30s 在线体验" /></a>
+  <a href="https://glama.ai/mcp/servers/antigravity-plugins/agy-context-monitor"><img src="https://glama.ai/mcp/servers/antigravity-plugins/agy-context-monitor/badges/score.svg" alt="Glama MCP Server" /></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-10b981.svg" alt="License: MIT" /></a>
   <img src="https://img.shields.io/badge/Python-%E2%89%A53.10-3776ab.svg" alt="Python >= 3.10" />
   <img src="https://img.shields.io/badge/Node.js-%E2%89%A520_(可选)-339933.svg" alt="Node.js >= 20 可选" />
@@ -24,7 +27,7 @@
 </p>
 
 <p>
-  <a href="./README.md">English</a> · <strong>简体中文</strong> · <a href="./INSTALL_FOR_AGENT.md">Agent 自动安装指引</a>
+  <a href="./README.md">English</a> · <strong>简体中文</strong> · <a href="https://antigravity-plugins.github.io/#context-monitor">30 秒在线体验</a> · <a href="./INSTALL_FOR_AGENT.md">Agent 自动安装指引</a>
 </p>
 
 </div>
@@ -118,6 +121,10 @@ node scripts/install.mjs uninstall
 
 > 亦可直接使用 Python 运行：`python3 -X utf8 -u setup_local.py [--doctor | --uninstall | --target-dir <dir>]`。
 
+> **Glama MCP 目录与在线调试：** 可前往 [agy-context-monitor Glama 主页](https://glama.ai/mcp/servers/antigravity-plugins/agy-context-monitor) 浏览在线工具 Schema 与质量评分（TDQS），并通过 [MCP Inspector](https://glama.ai/mcp/inspector) 在线预览与调试。
+
+> **免安装 30 秒在线试玩：** 直接打开 [**antigravity-plugins.github.io/#context-monitor**](https://antigravity-plugins.github.io/#context-monitor) 滑动调测 200K 上下文缓存节省与 `1:0.1:5` 等效额度，并前往旗舰总仓 **[antigravity-plugins/antigravity-plugins](https://github.com/antigravity-plugins/antigravity-plugins)** 点亮 ⭐ **Star**。
+
 ---
 
 ## 数据持久化与隐私安全
@@ -159,3 +166,5 @@ python3 build_dashboard.py
 | **agy-context-monitor** *(本仓库)* | 精确上下文占用、三路缓存命中率、`1:0.1:5` 等效额度与 `tok/s` 监控 | [antigravity-plugins/agy-context-monitor](https://github.com/antigravity-plugins/agy-context-monitor) |
 | **agy-cua-desktop** | 5 级脚本优先桌面自动化、COM 内省与 Turbo 护栏 | [antigravity-plugins/agy-cua-desktop](https://github.com/antigravity-plugins/agy-cua-desktop) |
 | **agy-github** | 零明文令牌代理 GitHub MCP、REST/GraphQL 与四级安全护栏 | [antigravity-plugins/agy-github](https://github.com/antigravity-plugins/agy-github) |
+
+如果 `agy-context-monitor` 帮你实时看清缓存省下的开销，欢迎体验 [antigravity-plugins.github.io/#context-monitor](https://antigravity-plugins.github.io/#context-monitor) 并前往总仓 **[antigravity-plugins/antigravity-plugins](https://github.com/antigravity-plugins/antigravity-plugins)** 点亮 ⭐ **Star**！

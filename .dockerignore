@@ -1,0 +1,10 @@
+.git
+.github
+node_modules
+vendor
+__pycache__
+*.pyc
+assets
+scripts
+test
+*.md
