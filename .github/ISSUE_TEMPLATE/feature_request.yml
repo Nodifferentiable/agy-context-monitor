@@ -1,0 +1,29 @@
+name: Feature Request
+description: Suggest an improvement or new telemetry metric for agy-context-monitor
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Motivation
+      description: What observability need or workflow gap does this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Design
+      description: Describe the proposed metric, dashboard widget, CLI flag, or top-bar capsule enhancement.
+    validations:
+      required: true
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Affected Surface
+      options:
+        - Analytics Engine (metrics.py)
+        - MCP Dashboard (dashboard.html)
+        - Zero-Token Hook Strip (hooks_runner.py)
+        - Windows Top-Bar Capsule (topbar_overlay.pyw)
+        - Installers / CLI

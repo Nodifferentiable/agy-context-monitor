@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 460" width="980" height="460" fill="none">
+  <defs>
+    <marker id="arrowZhLight" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#0284c7"/>
+    </marker>
+    <marker id="arrowZhEmeraldLight" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#059669"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="980" height="460" rx="18" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="490" y="36" text-anchor="middle" fill="#0f172a" font-family="Microsoft YaHei UI, PingFang SC, Segoe UI, sans-serif" font-size="18" font-weight="700">Context Monitor — 零侵入可观测架构图</text>
+  <text x="490" y="56" text-anchor="middle" fill="#475569" font-family="Microsoft YaHei UI, PingFang SC, Segoe UI, sans-serif" font-size="12">纯 Python 3.10+ 标准库驱动 · 精确上下文占用、三路缓存命中率、1:0.1:5 等效额度与毫秒级速度</text>
+
+  <!-- 左栏：Antigravity 宿主 -->
+  <rect x="28" y="80" width="252" height="346" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="154" y="106" text-anchor="middle" fill="#0284c7" font-family="Microsoft YaHei UI, PingFang SC, sans-serif" font-size="13" font-weight="700">ANTIGRAVITY 宿主环境</text>
+
+  <rect x="46" y="124" width="216" height="122" rx="10" fill="#f1f5f9" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="60" y="148" fill="#0f172a" font-family="Microsoft YaHei UI, PingFang SC, sans-serif" font-size="13" font-weight="600">原生会话日志</text>
+  <text x="60" y="168" fill="#475569" font-family="Consolas, monospace" font-size="11">transcript.jsonl</text>
+  <text x="60" y="190" fill="#334155" font-family="Microsoft YaHei UI, PingFang SC, sans-serif" font-size="11">• input_tokens (未缓存新增)</text>
+  <text x="60" y="208" fill="#334155" font-family="Microsoft YaHei UI, PingFang SC, sans-serif" font-size="11">• cache_read_tokens (缓存命中)</text>
+  <text x="60" y="226" fill="#334155" font-family="Microsoft YaHei UI, PingFang SC, sans-serif" font-size="11">• output_tokens 与步级时间戳</text>
+
+  <rect x="46" y="266" width="216" height="140" rx="10" fill="#f1f5f9" stroke="#6366f1" stroke-width="1.2"/>
+  <text x="60" y="290" fill="#0f172a" font-family="Microsoft YaHei UI, PingFang SC, sans-serif" font-size="13" font-weight="600">生命周期钩子</text>
+  <text x="60" y="310" fill="#475569" font-family="Consolas, monospace" font-size="11">hooks.json (5s 超时)</text>
+  <text x="60" y="332" fill="#334155" font-family="Microsoft YaHei UI, PingFang SC, sans-serif" font-size="11">• PreInvocation (记录调用起点)</text>
+  <text x="60" y="352" fill="#334155" font-family="Microsoft YaHei UI, PingFang SC, sans-serif" font-size="11">• PostInvocation (Hook 毫秒计时)</text>
+  <text x="60" y="372" fill="#334155" font-family="Microsoft YaHei UI, PingFang SC, sans-serif" font-size="11">• Stop (补齐对账并放行)</text>
+  <text x="60" y="392" fill="#059669" font-family="Microsoft YaHei UI, PingFang SC, sans-serif" font-size="10.5">不修改任何客户端核心程序</text>
+
+  <!-- 中栏：核心引擎 -->
+  <rect x="338" y="80" width="298" height="346" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="487" y="106" text-anchor="middle" fill="#059669" font-family="Microsoft YaHei UI, PingFang SC, sans-serif" font-size="13" font-weight="700">CONTEXT MONITOR 核心引擎</text>
+
+  <rect x="356" y="124" width="262" height="90" rx="10" fill="#f1f5f9" stroke="#10b981" stroke-width="1.2"/>
+  <text x="370" y="147" fill="#0f172a" font-family="Microsoft YaHei UI, PingFang SC, sans-serif" font-size="13" font-weight="600">hooks_runner.py + 持久化状态</text>
+  <text x="370" y="167" fill="#334155" font-family="Microsoft YaHei UI, PingFang SC, sans-serif" font-size="11">毫秒级耗时写入 timings.jsonl</text>
+  <text x="370" y="185" fill="#334155" font-family="Microsoft YaHei UI, PingFang SC, sans-serif" font-size="11">实时追踪 active_session.json 生成态</text>
+  <text x="370" y="203" fill="#475569" font-family="Consolas, monospace" font-size="10.5">原子替换写入 · 零并发损坏风险</text>
+
+  <rect x="356" y="226" width="262" height="100" rx="10" fill="#f1f5f9" stroke="#0284c7" stroke-width="1.2"/>
+  <text x="370" y="249" fill="#0f172a" font-family="Microsoft YaHei UI, PingFang SC, sans-serif" font-size="13" font-weight="600">metrics.py 计算引擎</text>
+  <text x="370" y="269" fill="#334155" font-family="Microsoft YaHei UI, PingFang SC, sans-serif" font-size="11">• 上下文：新增 + 缓存 + 输出 / 1M</text>
+  <text x="370" y="287" fill="#334155" font-family="Microsoft YaHei UI, PingFang SC, sans-serif" font-size="11">• 缓存率：最新步 / 会话均 / 热身后</text>
+  <text x="370" y="305" fill="#334155" font-family="Microsoft YaHei UI, PingFang SC, sans-serif" font-size="11">• 额度折算：1 : 0.1 : 5 与 tok/s 速度</text>
+  <text x="370" y="320" fill="#475569" font-family="Consolas, monospace" font-size="10.5">增量 history_cache.json (今日/7天/全部)</text>
+
+  <rect x="356" y="338" width="262" height="68" rx="10" fill="#f1f5f9" stroke="#6366f1" stroke-width="1.2"/>
+  <text x="370" y="361" fill="#0f172a" font-family="Microsoft YaHei UI, PingFang SC, sans-serif" font-size="13" font-weight="600">server.py (Stdio MCP 服务)</text>
+  <text x="370" y="381" fill="#334155" font-family="Microsoft YaHei UI, PingFang SC, sans-serif" font-size="11">open_context_monitor · poll · settings</text>
+  <text x="370" y="397" fill="#475569" font-family="Consolas, monospace" font-size="10.5">ui://context-monitor/dashboard.html</text>
+
+  <!-- 右栏：三大实时界面 -->
+  <rect x="694" y="80" width="258" height="346" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="823" y="106" text-anchor="middle" fill="#d97706" font-family="Microsoft YaHei UI, PingFang SC, sans-serif" font-size="13" font-weight="700">三大实时展示界面</text>
+
+  <rect x="712" y="124" width="222" height="90" rx="10" fill="#f1f5f9" stroke="#0284c7" stroke-width="1.2"/>
+  <text x="726" y="147" fill="#0f172a" font-family="Microsoft YaHei UI, PingFang SC, sans-serif" font-size="13" font-weight="600">1. MCP 交互式实时面板</text>
+  <text x="726" y="167" fill="#334155" font-family="Microsoft YaHei UI, PingFang SC, sans-serif" font-size="11">Aux Pane 右侧栏与全屏仪表盘</text>
+  <text x="726" y="185" fill="#334155" font-family="Microsoft YaHei UI, PingFang SC, sans-serif" font-size="11">2s 轮询 · SVG 趋势图 · 逐步骤明细</text>
+  <text x="726" y="203" fill="#059669" font-family="Microsoft YaHei UI, PingFang SC, sans-serif" font-size="10.5">Windows · macOS · Linux 全平台</text>
+
+  <rect x="712" y="226" width="222" height="90" rx="10" fill="#f1f5f9" stroke="#10b981" stroke-width="1.2"/>
+  <text x="726" y="249" fill="#0f172a" font-family="Microsoft YaHei UI, PingFang SC, sans-serif" font-size="13" font-weight="600">2. 每轮零 Token 状态条</text>
+  <text x="726" y="269" fill="#334155" font-family="Microsoft YaHei UI, PingFang SC, sans-serif" font-size="11">通过 user_markdown 注入最终回复底部</text>
+  <text x="726" y="287" fill="#334155" font-family="Microsoft YaHei UI, PingFang SC, sans-serif" font-size="11">systemMessage 置空 = 零上下文消耗</text>
+  <text x="726" y="305" fill="#059669" font-family="Microsoft YaHei UI, PingFang SC, sans-serif" font-size="10.5">Windows · macOS · Linux 全平台</text>
+
+  <rect x="712" y="328" width="222" height="78" rx="10" fill="#f1f5f9" stroke="#d97706" stroke-width="1.2"/>
+  <text x="726" y="351" fill="#0f172a" font-family="Microsoft YaHei UI, PingFang SC, sans-serif" font-size="13" font-weight="600">3. 顶部栏悬浮常驻胶囊</text>
+  <text x="726" y="370" fill="#334155" font-family="Microsoft YaHei UI, PingFang SC, sans-serif" font-size="11">topbar_overlay.pyw · 6 套主题与拖拽</text>
+  <text x="726" y="388" fill="#b45309" font-family="Microsoft YaHei UI, PingFang SC, sans-serif" font-size="10.5">Windows 原生增强特性</text>
+
+  <!-- 连线 -->
+  <line x1="262" y1="184" x2="350" y2="266" stroke="#0284c7" stroke-width="2" marker-end="url(#arrowZhLight)"/>
+  <line x1="262" y1="336" x2="350" y2="168" stroke="#059669" stroke-width="2" marker-end="url(#arrowZhEmeraldLight)"/>
+  <line x1="618" y1="366" x2="706" y2="168" stroke="#0284c7" stroke-width="2" marker-end="url(#arrowZhLight)"/>
+  <line x1="618" y1="168" x2="706" y2="270" stroke="#059669" stroke-width="2" marker-end="url(#arrowZhEmeraldLight)"/>
+  <line x1="618" y1="296" x2="706" y2="366" stroke="#0284c7" stroke-width="2" marker-end="url(#arrowZhLight)"/>
+</svg>

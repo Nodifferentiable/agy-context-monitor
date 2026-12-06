@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "monitor": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/scripts/mcp-launcher.mjs",
+        "--data-dir=${PLUGIN_DATA}"
+      ]
+    }
+  }
+}

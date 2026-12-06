@@ -1,0 +1,22 @@
+# Dependencies & build cache
+vendor/
+node_modules/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Machine-local environment bindings
+python_env.json
+
+# Runtime plugin state & logs (normally stored in PLUGIN_DATA)
+settings.json
+timings.jsonl
+active_session.json
+active_invocations.json
+overlay_status.json
+history_cache.json
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

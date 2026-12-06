@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <defs>
+    <linearGradient id="cmDarkBg" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="116" height="116" rx="26" fill="url(#cmDarkBg)" stroke="#334155" stroke-width="2"/>
+  <rect x="18" y="22" width="92" height="84" rx="18" stroke="#38bdf8" stroke-width="5" fill="#0b1220"/>
+  <path d="M37 83 A27 27 0 0 1 91 83" stroke="#818cf8" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <path d="M37 83 A27 27 0 0 1 79 60" stroke="#34d399" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <line x1="64" y1="83" x2="82" y2="62" stroke="#38bdf8" stroke-width="5.5" stroke-linecap="round"/>
+  <circle cx="64" cy="83" r="5" fill="#34d399"/>
+  <rect x="35" y="36" width="14" height="11" rx="3" fill="#38bdf8"/>
+  <rect x="55" y="32" width="14" height="15" rx="3" fill="#818cf8"/>
+  <rect x="75" y="28" width="14" height="19" rx="3" fill="#34d399"/>
+</svg>

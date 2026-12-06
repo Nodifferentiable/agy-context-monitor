@@ -1,0 +1,40 @@
+name: Bug Report
+description: Report a bug in agy-context-monitor
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Concise description of the issue.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Reproduction Steps
+      description: Commands, hook events, or dashboard actions to reproduce.
+    validations:
+      required: true
+  - type: textarea
+    id: doctor
+    attributes:
+      label: Doctor Output
+      description: Paste output from `node scripts/install.mjs doctor` (redact any personal paths before submitting).
+      render: json
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating System
+      options:
+        - Windows
+        - macOS
+        - Linux
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Python & Node.js Versions
+      placeholder: "e.g., Python 3.12.4, Node.js 20.18.0"

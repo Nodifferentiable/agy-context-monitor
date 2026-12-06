@@ -1,0 +1,73 @@
+{
+  "name": "agy-context-monitor",
+  "version": "1.0.0",
+  "description": "Zero-intrusion Antigravity plugin for real-time context occupancy, 3-way cache hit rate, API-equivalent consumption (1:0.1:5), and millisecond tok/s generation speed.",
+  "type": "module",
+  "license": "MIT",
+  "author": {
+    "name": "Nodifferentiable",
+    "url": "https://github.com/Nodifferentiable"
+  },
+  "contributors": [
+    {
+      "name": "Nodifferentiable",
+      "url": "https://github.com/Nodifferentiable"
+    },
+    {
+      "name": "huxin-li",
+      "url": "https://github.com/huxin-li"
+    }
+  ],
+  "homepage": "https://github.com/Nodifferentiable/agy-context-monitor#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Nodifferentiable/agy-context-monitor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Nodifferentiable/agy-context-monitor/issues"
+  },
+  "keywords": [
+    "antigravity",
+    "antigravity-plugin",
+    "context-monitor",
+    "mcp",
+    "mcp-app",
+    "token-usage",
+    "cache-hit-rate",
+    "tok-per-sec"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "agy-context-monitor": "./scripts/install.mjs"
+  },
+  "files": [
+    "assets/*.svg",
+    "skills/context-monitor/SKILL.md",
+    "scripts/*.mjs",
+    "plugin.json",
+    "mcp_config.json",
+    "hooks.json",
+    "hooks_runner.py",
+    "setup_local.py",
+    "server.py",
+    "metrics.py",
+    "overlay_launcher.py",
+    "build_dashboard.py",
+    "dashboard.html",
+    "start_topbar.vbs",
+    "topbar_overlay.pyw",
+    "install.ps1",
+    "install.sh",
+    "INSTALL_FOR_AGENT.md",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node scripts/run-tests.mjs && node --test ./test/privacy-and-integrity.test.mjs",
+    "install:plugin": "node scripts/install.mjs install",
+    "doctor": "node scripts/install.mjs doctor"
+  }
+}
